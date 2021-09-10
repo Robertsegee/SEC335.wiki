@@ -6,4 +6,5 @@ The issue I was having with this was using only outputting the hosts that were u
 The next step was to use fping in order to achieve the same thing> I had trouble with a couple things with fping, one being that the way it scans ranges is by putting in both ips which you want to scan between, also I had trouble with the flags but with assistance form others I was able to get it and run the command  
 fping -g -a -q -s 10.0.5.2 10.0.5.50 >sweep.txt  
 The final step was to use nmap to achieve effectively the same thing. Something interesting I found is that you need to run nmap as a sudo user or else you may not get the results that you are looking for. So the command I ran was  
-sudo nmap -sn 10.0.5.2-50 > sweep.txt
+sudo nmap -sn 10.0.5.2-50 > sweep.txt  
+The main things I had trouble with in this assignment was using flags with the commands I was running, even now I still did not fully get the nmap command. For the future I need to review these things as well as touch up on my bash because I am a little rusty.
