@@ -16,7 +16,7 @@ set PASSWORD (password)
 set RHOSTS (ip of target)   
 set LHOST (your ip)   
 There are other options that can be used such as:   
-proxies - proxy chanin of format type:host:port   
+PROXIES- proxy chanin of format type:host:port   
 RPORT - determine what port you are attacking   
 TARGETURI - base directory path   
 SSL - negotiate ssl/tls for outgoing connections   
