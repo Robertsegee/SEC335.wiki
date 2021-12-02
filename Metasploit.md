@@ -7,6 +7,9 @@ The next step is to identify the specific exploit which is going to be used. In 
 use exploit/multi/http/phpmyadmin_lfi_rce   
 After this is done you must adjust the options for the exploit so that it can actually attack the target, you can check the options by using the options command which is:   
 options   
+
+***
+
 Then you must set the option by using the set command, the following commands were used in this assignmnet:   
 set USERNAME (username)   
 set PASSWORD (password)   
