@@ -9,3 +9,13 @@ set USERNAME (username)
 set PASSWORD (password)   
 set RHOSTS (ip of target)   
 set LHOST (your ip)   
+There are other options that can be used such as:   
+proxies - proxy chanin of format type:host:port   
+RPORT - determine what port you are attacking   
+TARGETURI - base directory path   
+SSL - negotiate ssl/tls for outgoing connections   
+VHOST - HTTP server virtual host   
+LPORT - what port you are listening from   
+After you have adjusted the settings needed, you use the run command to then initiate the attack. After waiting a bit you will be presented with a line saying   
+metapeter>   
+This indicates the attack worked and a session was opened
